@@ -53,6 +53,8 @@ const WRITE_MARKERS = [
   "<replace_in_file>",
   "<apply_diff>",
   "<edit_file>",
+  // cline CLI 3.x: editor tool with new_text argument (create + str-replace)
+  "new_text",
 ];
 const ENDGAME_MARKERS = [
   "npm test",
