@@ -48,6 +48,11 @@ const WRITE_MARKERS = [
   '"name":"apply_diff',
   '"name":"write_to_file',
   '"name":"replace_in_file',
+  // cline (and kin) embed tool use as XML-style text, not OpenAI tool_calls
+  "<write_to_file>",
+  "<replace_in_file>",
+  "<apply_diff>",
+  "<edit_file>",
 ];
 const ENDGAME_MARKERS = [
   "npm test",
